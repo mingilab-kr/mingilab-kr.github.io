@@ -4,8 +4,6 @@ description: "혼동 행렬, 정밀도·재현율·F1, macro·weighted, Cohen's 
 tags: [NLP, Evaluation, Kappa]
 ---
 
-# 04 분류 평가 — 정밀도·재현율·kappa
-
 
 ## 혼동 행렬과 기본 지표 — Part = "Belt"인지 예측
 

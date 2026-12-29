@@ -3,8 +3,6 @@ title: "01 Core 개념·기준"
 description: "2권 1∼4장 — 수리불가/수리가능, 고장 3계층, Nowlan & Heap 6패턴, FMEA·FMECA(RPN vs AP), RCM 결정 로직, ISO 14224·마감코드."
 ---
 
-# 01 Core 개념·기준
-
 
 ## 노트
 

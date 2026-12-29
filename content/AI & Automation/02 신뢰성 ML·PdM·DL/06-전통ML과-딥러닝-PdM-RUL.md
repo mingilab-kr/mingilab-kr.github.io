@@ -4,8 +4,6 @@ description: "창·특징·라벨, 데이터 누수와 GroupKFold, Autoencoder �
 tags: [PdM, MachineLearning, DeepLearning, RUL]
 ---
 
-# 06 전통 ML과 딥러닝 — PdM·RUL
-
 
 ## 센서 데이터 ML 흐름
 

@@ -4,8 +4,6 @@ description: "관리도 EWMA·CUSUM, 과분산 주의, Isolation Forest, Surviva
 tags: [AnomalyDetection, EWMA, CUSUM, IsolationForest]
 ---
 
-# 04 이상 감지 — EWMA·CUSUM·Isolation Forest
-
 
 ## 무엇을 감지하나
 

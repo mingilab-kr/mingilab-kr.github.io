@@ -4,8 +4,6 @@ description: "숏츠 3채널 공통 운영 규칙, 지표 정의, 실험으로 �
 tags: [Shorts, VideoProduction, Experiment]
 ---
 
-# 숏폼 Trial & Error · 영상 제작 연습
-
 | 채널 | 주제 | 포맷 | 슬롯 |
 |---|---|---|---|
 | [한타석랩](https://www.youtube.com/channel/UCxYKJFQQd95_GB8Z7zhgftg) | KBO 타자 vs MLB 투수 1:1 한 타석 | 35∼50초 · 1080×1920 · 30fps | 07:00 |

@@ -4,8 +4,6 @@ description: "pandas·NumPy·SciPy·statsmodels·lifelines, TBF 계산(pandas·S
 tags: [Statistics, Python, SQL, pandas]
 ---
 
-# 07 Python·SQL 핵심 패턴
-
 
 ## Python 핵심 라이브러리
 

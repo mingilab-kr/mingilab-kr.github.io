@@ -4,8 +4,6 @@ description: "우도·로그우도, 우측·구간 중도절단과 좌측 절단
 tags: [Statistics, MLE, Censoring]
 ---
 
-# 02 MLE와 중도절단
-
 
 ## MLE(최대우도추정)의 아이디어
 

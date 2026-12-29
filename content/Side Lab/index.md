@@ -3,8 +3,6 @@ title: "Side Lab"
 description: "스포츠 데이터 사이언스 · 영상 제작 연습 · 숏츠 자동화 — 실험 노트."
 ---
 
-# Side Lab
-
 <div class="kb-hub-grid kb-hub-grid--navy">
   <div class="kb-hub-card kb-hub-card--amber">
     <span class="kb-hub-num">01 · VIDEO PRACTICE</span>

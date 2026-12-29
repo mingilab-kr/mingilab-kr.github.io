@@ -4,8 +4,6 @@ description: "확률도와 Benard 근사, 같은 η 다른 β의 해석, 경쟁 
 tags: [Reliability, Weibull, CompetingRisks]
 ---
 
-# 01 Weibull 심화 — 확률도·경쟁 위험·혼합 분포
-
 
 <figure class="kb-chart">
   <img src="/assets/charts/weibull_curves.png" alt="Weibull 위험함수 h(t)와 신뢰도 R(t) 곡선 — β=0.7 초기 고장, β=1.0 우발 고장, β=2.5 마모 고장 (η=100 공통)" loading="lazy">

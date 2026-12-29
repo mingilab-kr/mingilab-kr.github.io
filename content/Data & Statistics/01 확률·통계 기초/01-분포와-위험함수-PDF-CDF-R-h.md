@@ -4,8 +4,6 @@ description: "PDF/CDF/R(t)/h(t), 지수·Weibull·대수정규·포아송·음�
 tags: [Statistics, Distribution, Weibull]
 ---
 
-# 01 분포와 위험함수 — PDF·CDF·R(t)·h(t)
-
 
 ## 핵심 개념 네 가지
 

@@ -3,8 +3,6 @@ title: "AI & Automation"
 description: "정비기록 NLP·LLM, 신뢰성 ML·PdM·DL, Data Product·MLOps — 분석을 도구와 운영 체계로 만드는 Core 노트."
 ---
 
-# AI & Automation · ML·NLP·MLOps
-
 <div class="kb-hub-grid">
   <div class="kb-hub-card kb-hub-card--indigo">
     <span class="kb-hub-num">CHAPTER 01</span>

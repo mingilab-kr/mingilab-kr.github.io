@@ -4,8 +4,6 @@ description: "No·Complete·Partial pooling, 계층 Weibull 모델 구조, Gamma
 tags: [Bayesian, Hierarchical, EmpiricalBayes]
 ---
 
-# 03 계층 Bayesian · 경험적 베이즈
-
 
 ## 세 가지 선택
 

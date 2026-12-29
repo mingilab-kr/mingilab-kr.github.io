@@ -3,8 +3,6 @@ title: "03 Data Product·MLOps"
 description: "5권 8∼10장 — 데이터 아키텍처(원천→정제→마트), Data Product·의사결정 도구, MLOps(드리프트·재실행·모니터링)."
 ---
 
-# 03 Data Product·MLOps
-
 
 ## 노트
 

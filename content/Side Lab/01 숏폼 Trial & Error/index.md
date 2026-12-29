@@ -3,8 +3,6 @@ title: "01 숏폼 Trial & Error"
 description: "영상 제작 연습 — 3채널 공통 운영 규칙과 지표 정의."
 ---
 
-# 01 숏폼 Trial & Error
-
 - [[숏폼-Trial-and-Error-로직|숏폼 Trial & Error 로직]] — 채널 표, 운영 규칙, 지표 정의, 변경 규칙
 
 ## 운영 규칙 요약

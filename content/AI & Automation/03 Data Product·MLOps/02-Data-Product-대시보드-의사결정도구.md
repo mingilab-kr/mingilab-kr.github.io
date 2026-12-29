@@ -4,8 +4,6 @@ description: "사용자별 질문, 좋은 대시보드 원칙 5, Prototype→Pro
 tags: [DataProduct, Dashboard, DecisionTool]
 ---
 
-# 02 Data Product — 대시보드·의사결정 도구
-
 
 ## 사용자별로 다른 질문
 

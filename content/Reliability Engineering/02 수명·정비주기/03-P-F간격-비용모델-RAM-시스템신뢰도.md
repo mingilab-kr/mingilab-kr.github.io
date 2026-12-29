@@ -4,8 +4,6 @@ description: "P-F 간격과 조건 점검 주기, 비용 최적 교체 모델(Ag
 tags: [Reliability, PFInterval, Replacement, RAM]
 ---
 
-# 03 P-F 간격 · 비용 모델 · RAM
-
 
 ## P-F 간격 (P-F interval)
 

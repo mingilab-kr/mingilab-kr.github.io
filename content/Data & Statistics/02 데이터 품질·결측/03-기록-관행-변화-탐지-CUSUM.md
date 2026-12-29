@@ -4,8 +4,6 @@ description: "총량 보존 확인, 하루 단위 보기, 보고자×유형, 내
 tags: [DataQuality, ChangePoint, CUSUM]
 ---
 
-# 03 기록 관행 변화 탐지 · CUSUM
-
 
 ## 탐지 방법
 

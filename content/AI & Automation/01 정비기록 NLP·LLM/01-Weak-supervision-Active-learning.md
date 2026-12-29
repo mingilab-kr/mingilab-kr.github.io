@@ -4,8 +4,6 @@ description: "라벨링 함수와 라벨 모델, 불확실한 건만 묻는 능�
 tags: [NLP, WeakSupervision, ActiveLearning]
 ---
 
-# 01 Weak supervision · Active learning
-
 
 ## Weak supervision (약한 지도학습)
 

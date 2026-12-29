@@ -4,8 +4,6 @@ description: "Kaplan-Meier 계단식 계산, Log-rank 검정, Cox 비례위험�
 tags: [SurvivalAnalysis, KaplanMeier, Cox]
 ---
 
-# 01 생존분석 — KM·Log-rank·Cox
-
 
 ## Kaplan-Meier (KM)
 

@@ -4,8 +4,6 @@ description: "과분산 확인, 음이항 분포, 노출과 offset, rate ratio �
 tags: [Statistics, Poisson, NegativeBinomial, GLM]
 ---
 
-# 05 건수 모델 — 포아송·음이항·GLM
-
 
 ## 포아송의 가정과 과분산
 

@@ -3,8 +3,6 @@ title: "01 정비기록 NLP·LLM"
 description: "3권 8∼11장 — Weak supervision·Active learning, 정비 기록 전처리·표현, 규칙→ML→Transformer→LLM 단계별 분류 전략, 분류 평가 지표."
 ---
 
-# 01 정비기록 NLP·LLM
-
 
 ## 노트
 

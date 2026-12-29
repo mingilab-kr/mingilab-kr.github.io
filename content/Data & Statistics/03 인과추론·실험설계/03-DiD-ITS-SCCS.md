@@ -4,8 +4,6 @@ description: "이중차분과 평행 추세, 단절 시계열의 수준·기울�
 tags: [CausalInference, DiD, ITS, SCCS]
 ---
 
-# 03 DiD · ITS · SCCS
-
 
 ## 이중차분 (DiD, Difference-in-Differences)
 

@@ -4,8 +4,6 @@ description: "Rubin의 결측 분류, 판단 흐름, 그룹별 결측률, MCAR·
 tags: [DataQuality, MissingData, MCAR]
 ---
 
-# 02 결측 메커니즘 — MCAR·MAR·MNAR
-
 
 ## 세 가지 메커니즘 (Rubin의 분류)
 

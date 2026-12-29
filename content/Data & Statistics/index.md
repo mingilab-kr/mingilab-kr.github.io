@@ -3,8 +3,6 @@ title: "Data & Statistics"
 description: "확률·통계 기초, 데이터 품질·결측, 인과추론·실험설계 — 데이터 분석 Core 노트."
 ---
 
-# Data & Statistics · 데이터·통계·인과추론
-
 <div class="kb-hub-grid">
   <div class="kb-hub-card kb-hub-card--teal">
     <span class="kb-hub-num">CHAPTER 01</span>

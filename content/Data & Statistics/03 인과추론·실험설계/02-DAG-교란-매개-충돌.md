@@ -4,8 +4,6 @@ description: "DAG로 무엇을 보정해야 하고 무엇을 보정하면 안 �
 tags: [CausalInference, DAG, Confounder]
 ---
 
-# 02 DAG — 교란·매개·충돌
-
 
 ## 예시 DAG — PM 시점과 고장 수
 

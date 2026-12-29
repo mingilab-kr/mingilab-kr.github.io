@@ -4,8 +4,6 @@ description: "데이터·개념 drift, PSI 계산과 기준, 운영 체크리스
 tags: [MLOps, Drift, PSI, Monitoring]
 ---
 
-# 03 MLOps — 드리프트·PSI·모니터링
-
 
 ## 무엇이 변하나
 

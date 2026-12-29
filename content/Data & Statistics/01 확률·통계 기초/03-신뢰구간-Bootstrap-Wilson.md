@@ -4,8 +4,6 @@ description: "신뢰구간 해석, Bootstrap과 cluster bootstrap, 비율의 Wil
 tags: [Statistics, ConfidenceInterval, Bootstrap, Wilson]
 ---
 
-# 03 신뢰구간 · Bootstrap · Wilson
-
 
 ## 신뢰구간 해석 — 자주 틀리는 부분
 

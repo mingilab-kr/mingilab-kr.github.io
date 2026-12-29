@@ -4,8 +4,6 @@ description: "HPP·NHPP·재생 과정의 가정, Laplace 검정과 한계, Reve
 tags: [Reliability, NHPP, CrowAMSAA, Renewal]
 ---
 
-# 02 수리가능 시스템 — HPP·NHPP·재생·GRP
-
 
 ## 세 가지 모델
 

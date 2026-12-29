@@ -3,8 +3,6 @@ title: "01 확률·통계 기초"
 description: "1권 1∼8장 — PDF/CDF/R(t)/h(t), 주요 분포, MLE·중도절단, 신뢰구간·Bootstrap·Wilson, 가설검정·다중검정, 건수 GLM, Bayesian 기초, Python/SQL."
 ---
 
-# 01 확률·통계 기초
-
 
 ## 노트
 

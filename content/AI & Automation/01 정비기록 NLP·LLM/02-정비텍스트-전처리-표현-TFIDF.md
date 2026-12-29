@@ -4,8 +4,6 @@ description: "TLP 특징, 구조 분리→정규화→오타 사전→토큰화�
 tags: [NLP, TLP, TFIDF]
 ---
 
-# 02 정비 텍스트 전처리·표현 — TF-IDF
-
 
 ## 정비 텍스트의 특징
 

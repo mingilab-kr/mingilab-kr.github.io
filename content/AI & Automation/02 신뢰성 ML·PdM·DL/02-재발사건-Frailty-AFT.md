@@ -4,8 +4,6 @@ description: "Andersen–Gill·PWP·Gap time, Frailty 무작위 효과와 이질
 tags: [SurvivalAnalysis, RecurrentEvents, Frailty, AFT]
 ---
 
-# 02 재발 사건 — Frailty·AFT
-
 
 ## 재발 사건 모델
 

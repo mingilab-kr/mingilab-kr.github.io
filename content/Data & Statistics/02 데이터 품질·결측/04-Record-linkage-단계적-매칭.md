@@ -4,8 +4,6 @@ description: "Tier 1∼5 단계적 매칭, 정규화·규칙 변환·상위 자�
 tags: [DataQuality, RecordLinkage, FuzzyMatching]
 ---
 
-# 04 Record linkage — 단계적 매칭
-
 
 ## 단계적 매칭 (Tiered matching)
 

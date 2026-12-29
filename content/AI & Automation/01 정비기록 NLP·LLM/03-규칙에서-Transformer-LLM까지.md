@@ -4,8 +4,6 @@ description: "Level 1∼5 단계별 분류 전략, 계층 분류, LLM 구조화 
 tags: [NLP, LLM, Transformer, Classification]
 ---
 
-# 03 규칙에서 Transformer·LLM까지
-
 
 ## 단계적 접근
 

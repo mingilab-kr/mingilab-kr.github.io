@@ -4,8 +4,6 @@ description: "사후분포, Beta–Binomial 예제, 축소(shrinkage), 계층 �
 tags: [Statistics, Bayesian, Shrinkage]
 ---
 
-# 06 Bayesian 기초 — 축소·신용구간
-
 
 ## 핵심 공식
 

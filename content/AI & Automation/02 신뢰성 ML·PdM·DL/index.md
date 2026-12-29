@@ -3,8 +3,6 @@ title: "02 신뢰성 ML·PdM·DL"
 description: "4권 1∼10장 — Kaplan-Meier·Cox, 재발 사건(Frailty·AFT), 계층 Bayesian·경험적 베이즈, 이상감지, 진동 특징·FFT, 전통 ML·DL·RUL, 경보 운영."
 ---
 
-# 02 신뢰성 ML·PdM·DL
-
 
 앞부분(1∼5장)은 정비 기록(WO) 기반 통계 ML, 뒷부분(6∼10장)은 센서 신호 기반 PdM과 Deep Learning이다.
 
