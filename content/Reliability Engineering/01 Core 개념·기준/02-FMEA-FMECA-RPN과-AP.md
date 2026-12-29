@@ -45,7 +45,7 @@ RPN = S × O × D는 오래 쓰였지만 곱셈이라 심각도가 높은 항목
 - S = 10, O = 2, D = 2 → **RPN 40** (안전 문제인데 낮게 나옴)
 - S = 4, O = 5, D = 5 → **RPN 100** (경미한데 높게 나옴)
 
-AIAG-VDA FMEA(2019)는 RPN 대신 **Action Priority(AP)**를 쓴다. S를 먼저 보고, 그다음 O, D 순으로 High / Medium / Low를 정하는 표(lookup table) 방식이다. 심각도가 높으면 O·D가 낮아도 우선순위가 올라간다. 회의실에서 RPN 순위만 보고 "336이 1순위"를 정하지 않는다.
+AIAG-VDA FMEA(2019)는 RPN 대신 **Action Priority**(AP)를 쓴다. S를 먼저 보고, 그다음 O, D 순으로 High / Medium / Low를 정하는 표(lookup table) 방식이다. 심각도가 높으면 O·D가 낮아도 우선순위가 올라간다. 회의실에서 RPN 순위만 보고 "336이 1순위"를 정하지 않는다.
 
 ## FMECA — 정량적 위험도
 
