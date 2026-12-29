@@ -9,7 +9,7 @@ tags: [Statistics, ConfidenceInterval, Bootstrap, Wilson]
 
 90% 신뢰구간 [0.95, 1.30]의 올바른 의미: 같은 방식으로 데이터를 모으고 구간을 만드는 일을 100번 반복하면, 그중 약 90번은 참값을 포함한다.
 
-실무 해석: **구간이 1을 포함하면 "β > 1(마모)"이라고 단정할 수 없다.** "β의 90% 하한이 1을 넘을 때만 마모로 판정"하는 식으로 기준을 잡는다.
+실무 해석: 구간이 1을 포함하면 "β > 1(마모)"이라고 단정할 수 없다. "β의 90% 하한이 1을 넘을 때만 마모로 판정"하는 식으로 기준을 잡는다.
 
 ## Bootstrap — 공식 없이 신뢰구간 만들기
 
@@ -42,7 +42,7 @@ print(round(lo, 2), round(hi, 2))
 
 같은 자산에서 나온 고장 간격들은 서로 닮았다(같은 설치 상태, 같은 작업 환경). 간격 하나하나를 독립인 것처럼 뽑으면 신뢰구간이 실제보다 좁게 나온다.
 
-해결: 간격이 아니라 **자산 단위로 복원추출**한다. 자산 A가 뽑히면 A의 간격 전부가 함께 들어간다. 간격 단위 bootstrap에서 cluster bootstrap으로 바꾸면 신뢰구간이 넓어지고, 마모로 판정했던 모드 일부가 "우발"로 내려갈 수 있다.
+해결: 간격이 아니라 자산 단위로 복원추출한다. 자산 A가 뽑히면 A의 간격 전부가 함께 들어간다. 간격 단위 bootstrap에서 cluster bootstrap으로 바꾸면 신뢰구간이 넓어지고, 마모로 판정했던 모드 일부가 "우발"로 내려갈 수 있다.
 
 ```python
 assets = df.asset.unique()
@@ -71,6 +71,11 @@ $$
 $$
 
 재발률 기준(예: "30일 재발 ≥ 35%")으로 판정할 때 Wilson 구간을 붙이면, 건수가 적은 모드의 판정을 보수적으로 할 수 있다.
+
+<figure class="kb-chart">
+  <img src="/assets/charts/wilson_coverage.png" alt="비율 신뢰구간의 포함률 비교 — n이 작을 때(p=0.30)와 p가 0·1에 가까울 때(n=20)의 Wald·Wilson·Clopper-Pearson 95% 구간" loading="lazy">
+  <figcaption>이항분포로 정확히 계산한 95% 구간의 실제 포함률. n이 작거나 p가 0·1에 가까울 때 Wald 구간은 95%를 크게 밑돌고, Wilson은 95% 근처를 유지한다. n=40·p=0.30이면 Wald 93.0%, Wilson 94.4%다.</figcaption>
+</figure>
 
 ```python
 from statsmodels.stats.proportion import proportion_confint

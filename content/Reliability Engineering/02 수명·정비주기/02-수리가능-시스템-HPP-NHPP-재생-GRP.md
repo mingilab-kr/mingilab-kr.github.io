@@ -31,7 +31,7 @@ $\bar{t}$는 고장 시점의 평균, $n$은 고장 수. $U>0$이면 고장이 �
 
 ## 검정의 가정을 조심하라
 
-Laplace 검정은 **HPP**(고장 간격이 지수분포)를 기준으로 한다. 재생 과정에서 $\beta<1$이면 고장 직후 재발이 몰려 "개선"처럼 보일 수 있다. 이럴 때는 분포 형태와 무관한 **Reverse Arrangement Test**(고장 간격의 순서만 보는 비모수 검정)나 **Lewis–Robinson 검정**(Laplace 통계량을 고장 간격의 변동계수로 나눔)을 쓴다.
+Laplace 검정은 HPP(고장 간격이 지수분포)를 기준으로 한다. 재생 과정에서 $\beta<1$이면 고장 직후 재발이 몰려 "개선"처럼 보일 수 있다. 이럴 때는 분포 형태와 무관한 Reverse Arrangement Test(고장 간격의 순서만 보는 비모수 검정)나 Lewis–Robinson 검정(Laplace 통계량을 고장 간격의 변동계수로 나눔)을 쓴다.
 
 ## Crow-AMSAA (Power law NHPP)
 

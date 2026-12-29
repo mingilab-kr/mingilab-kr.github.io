@@ -20,7 +20,7 @@ description: "Baseball Analytics · 영상 제작 연습 · 숏츠 자동화 —
     <span class="kb-hub-num">03 · SPORTS DATA SCIENCE</span>
     <div class="kb-hub-title"><a href="/Side-Lab/03-야구-시뮬레이션/">야구 시뮬레이션</a></div>
     <p class="kb-hub-desc">Baseball Analytics · Sabermetrics — Plate-Appearance Markov Model, League Translation Factor, Matchup Optimization.</p>
-    <span class="kb-hub-meta">2 Notes · Baseball Analytics</span>
+    <span class="kb-hub-meta">3 Notes · Baseball Analytics</span>
   </div>
   <div class="kb-hub-card kb-hub-card--amber">
     <span class="kb-hub-num">04 · SHORTS AUTOMATION</span>
@@ -36,13 +36,13 @@ description: "Baseball Analytics · 영상 제작 연습 · 숏츠 자동화 —
 |---|---|---|---|
 | 한타석랩 | [채널 열기](https://www.youtube.com/channel/UCxYKJFQQd95_GB8Z7zhgftg) | KBO 타자 vs MLB 투수 1:1 한 타석 (Baseball Analytics) | 07:00 |
 | 모르면손해보는돈 | [채널 열기](https://www.youtube.com/channel/UCG_iuoWD9r0iVNfKyz_z3wA) | 생활 법령·돈 (숏츠 자동화) | 13:00 |
-| 철학의힘 | [채널 열기](https://www.youtube.com/channel/UCDvIWg5srmW-GCUNGEQAlPw) | 사상가 한 줄 위로 (영상 제작 연습) | 19:00 |
+| 철학의힘 | [채널 열기](https://www.youtube.com/channel/UCDvIWg5srmW-GCUNGEQAlPw) | 사상가 한 줄 위로 (영상 제작 연습) | 06:30 |
 
 ## 정리 기준
 
-- **가정과 실측을 분리한다.** 추정치는 추정으로 표기하고 표본 수를 함께 적는다.
-- **한 편에 변수 하나.** 실측을 보고 다음 편에서 바꿀 변수 하나만 고른다.
-- **렌더는 값을 그대로 옮긴다.** 확률·결말 계산은 모델이 전담하고 그래픽은 결과를 바꾸지 않는다.
+- 가정과 실측을 분리한다. 추정치는 추정으로 표기하고 표본 수를 함께 적는다.
+- 한 편에 변수 하나. 실측을 보고 다음 편에서 바꿀 변수 하나만 고른다.
+- 렌더는 값을 그대로 옮긴다. 확률·결말 계산은 모델이 전담하고 그래픽은 결과를 바꾸지 않는다.
 
 ## 다른 대분류
 

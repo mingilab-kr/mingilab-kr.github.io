@@ -73,7 +73,7 @@ df["anomaly"] = iso.predict(X) == -1
 | Gradient Boosting (Cox·AFT 목적함수) | XGBoost 등에서 생존 목적함수 지원 |
 | DeepSurv | 신경망 Cox 모델 |
 
-평가 지표: **C-index**(위험이 높다고 예측한 쪽이 실제로 먼저 고장 나는 비율, 0.5 = 무작위, 1 = 완벽), **Integrated Brier score**(시간별 예측 오차).
+평가 지표: C-index(위험이 높다고 예측한 쪽이 실제로 먼저 고장 나는 비율, 0.5 = 무작위, 1 = 완벽), Integrated Brier score(시간별 예측 오차).
 
 실무 조언: 정비 기록만으로는 Cox·Weibull 대비 ML의 이득이 작은 경우가 많다. 공변량이 많고 관계가 복잡할 때 쓰고, 반드시 Cox와 C-index로 비교한다.
 
