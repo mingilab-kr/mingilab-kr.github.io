@@ -85,7 +85,7 @@ modified: 2026-12-29
     <p class="kb-track-desc">스포츠 데이터 사이언스 관점의 야구 확률 모델, 영상 제작 연습으로서의 숏츠, 그리고 자동화 파이프라인을 직접 만들어 보며 고쳐 나가는 실험장이다.</p>
     <p class="kb-track-key"><span class="kb-key-tag">Sports DS</span> 야구 시뮬레이션 · <span class="kb-key-tag">영상 제작 연습</span> 숏츠 · <span class="kb-key-tag">숏츠 자동화</span> 파이프라인</p>
     <div class="kb-chips">
-      <a href="/Side-Lab/01-숏폼-Trial--and--Error/">01 숏폼 Trial &amp; Error</a>
+      <a href="/Side-Lab/01-숏폼-Trial--and--Error/">01 숏폼 Trial &amp; Error <em>1</em></a>
       <a href="/Side-Lab/02-채널별-실험-기록/">02 채널별 실험 기록 <em>3</em></a>
       <a href="/Side-Lab/03-야구-시뮬레이션/">03 야구 시뮬레이션 · Sports DS <em>2</em></a>
       <a href="/Side-Lab/04-콘텐츠-자동화/">04 콘텐츠 자동화 <em>2</em></a>

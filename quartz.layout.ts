@@ -13,6 +13,22 @@ export const sharedPageComponents: SharedLayout = {
   }),
 }
 
+// Explorer sort: tracks in numbered order (01 Reliability → 04 Side Lab),
+// then chapters alphabetically with numeric awareness.
+// NOTE: serialized with .toString() into the client bundle — keep it self-contained.
+const explorerSort = (a: any, b: any) => {
+  const order = ["Reliability Engineering", "Data & Statistics", "AI & Automation", "Side Lab"]
+  if (a.isFolder !== b.isFolder) return a.isFolder ? -1 : 1
+  const ai = order.indexOf(a.displayName)
+  const bi = order.indexOf(b.displayName)
+  if (ai !== -1 || bi !== -1) {
+    if (ai === -1) return 1
+    if (bi === -1) return -1
+    return ai - bi
+  }
+  return a.displayName.localeCompare(b.displayName, undefined, { numeric: true, sensitivity: "base" })
+}
+
 // components for pages that display a single page (e.g. a single note)
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
@@ -52,6 +68,7 @@ export const defaultContentPageLayout: PageLayout = {
       folderDefaultState: "collapsed",
       folderClickBehavior: "collapse",
       useSavedState: true,
+      sortFn: explorerSort,
     }),
   ],
   right: [
@@ -102,6 +119,7 @@ export const defaultListPageLayout: PageLayout = {
       folderDefaultState: "collapsed",
       folderClickBehavior: "collapse",
       useSavedState: true,
+      sortFn: explorerSort,
     }),
   ],
   right: [],
