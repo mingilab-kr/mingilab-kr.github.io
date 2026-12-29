@@ -1,6 +1,6 @@
 ---
 title: "Side Lab"
-description: "스포츠 데이터 사이언스 · 영상 제작 연습 · 숏츠 자동화 — 실험 노트."
+description: "Baseball Analytics · 영상 제작 연습 · 숏츠 자동화 — 실험 노트."
 ---
 
 <div class="kb-hub-grid kb-hub-grid--navy">
@@ -13,7 +13,7 @@ description: "스포츠 데이터 사이언스 · 영상 제작 연습 · 숏츠
   <div class="kb-hub-card kb-hub-card--amber">
     <span class="kb-hub-num">02 · CHANNEL NOTES</span>
     <div class="kb-hub-title"><a href="/Side-Lab/02-채널별-실험-기록/">채널별 실험 기록</a></div>
-    <p class="kb-hub-desc">한타석랩(Sports DS) · 철학의힘(영상 제작 연습) · 모르면손해보는돈(숏츠 자동화) 제작 로직.</p>
+    <p class="kb-hub-desc">한타석랩(Baseball Analytics) · 철학의힘(영상 제작 연습) · 모르면손해보는돈(숏츠 자동화) 제작 로직.</p>
     <span class="kb-hub-meta">3 Notes</span>
   </div>
   <div class="kb-hub-card kb-hub-card--amber">

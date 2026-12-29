@@ -124,7 +124,7 @@ description: "통계·신뢰성·데이터 분석 노트 — Reliability Enginee
   <a class="kb-flow-node kb-flow-node--amber" href="/Side-Lab/">
     <span class="kb-flow-num">04</span>
     <span class="kb-flow-name">Side Lab</span>
-    <span class="kb-flow-meta">Sports DS · 제작 실험</span>
+    <span class="kb-flow-meta">Baseball Analytics · 제작 실험</span>
   </a>
 </div>
 
