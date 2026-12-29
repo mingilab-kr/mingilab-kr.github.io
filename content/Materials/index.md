@@ -54,7 +54,7 @@ description: "밍기랩 Materials — Reliability Analytics Series 정제 학습
   <a class="kb-mat-card kb-mat-card--navy" href="/assets/materials/Vol5_Causal_Inference_DOE_DataProduct.pdf" download>
     <span class="kb-mat-vol">VOL. 05</span>
     <span class="kb-mat-title">인과추론·실험 설계와 Data Product·MLOps</span>
-    <span class="kb-mat-sub">"PM을 바꾸면 고장이 줄어드는가"에 답하는 방법</span>
+    <span class="kb-mat-sub">“PM을 바꾸면 고장이 줄어드는가”에 답하는 방법</span>
     <p class="kb-mat-desc">상관과 인과·잠재 결과, DAG(교란·매개·충돌), 이중차분(DiD), 단절 시계열(ITS), SCCS, 성향점수·매칭·IPW, 실험 설계·검정력·군집 무작위, 데이터 아키텍처 3계층·Snowflake, Data Product·대시보드·what-if, MLOps·PSI·운영 체크리스트 — 10개 장 · 확인 문제 8 · 용어집 49</p>
     <span class="kb-mat-meta"><b>14쪽</b> · PDF · 0.23 MB</span>
     <span class="kb-mat-btn">PDF 다운로드 →</span>
