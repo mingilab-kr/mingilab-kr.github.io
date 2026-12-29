@@ -2,7 +2,7 @@
 
 통계·신뢰성·데이터 분석 노트 사이트.
 
-- Live: https://aldzp923-art.github.io
+- Live: https://mingilab-kr.github.io
 - Built with [Quartz v4](https://quartz.jzhao.xyz/)
 - Deploy: GitHub Actions → GitHub Pages (`.github/workflows/deploy.yml`)
 
