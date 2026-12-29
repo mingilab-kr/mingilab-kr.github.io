@@ -151,7 +151,7 @@ description: "통계·신뢰성·데이터 분석 노트 — Reliability Enginee
   </a>
   <a class="kb-quick kb-quick--teal" href="/Data--and--Statistics/01-확률·통계-기초/01-분포와-위험함수-PDF-CDF-R-h">
     <span class="kb-quick-cat">Data · 01 확률·통계</span>
-    <span class="kb-quick-title">분포와 위험함수 — PDF·CDF·R(t)·h(t)</span>
+    <span class="kb-quick-title">분포와 위험함수 — h(t)</span>
     <span class="kb-quick-desc">위험함수 모양으로 시간기준 교체의 의미를 읽는다</span>
     <span class="kb-quick-arrow" aria-hidden="true">→</span>
   </a>
@@ -163,7 +163,7 @@ description: "통계·신뢰성·데이터 분석 노트 — Reliability Enginee
   </a>
   <a class="kb-quick kb-quick--indigo" href="/AI--and--Automation/02-신뢰성-ML·PdM·DL/01-생존분석-KM-Logrank-Cox">
     <span class="kb-quick-cat">AI · 신뢰성 ML</span>
-    <span class="kb-quick-title">생존분석 — KM·Log-rank·Cox</span>
+    <span class="kb-quick-title">생존분석 — KM·Cox</span>
     <span class="kb-quick-desc">분포 가정 없이 생존곡선을 그리고 위험 요인을 회귀로 본다</span>
     <span class="kb-quick-arrow" aria-hidden="true">→</span>
   </a>
