@@ -125,27 +125,27 @@ modified: 2026-12-29
 </div>
 
 <div class="kb-quick-grid">
-  <a class="kb-quick kb-quick--navy" href="/Reliability-Engineering/01-Core-개념·기준/02-FMEA-FMECA-RPN과-AP/">
+  <a class="kb-quick kb-quick--navy" href="/Reliability-Engineering/01-Core-개념·기준/02-FMEA-FMECA-RPN과-AP">
     <span class="kb-quick-cat">Reliability · 01 Core</span>
     <span class="kb-quick-title">FMEA · FMECA — RPN과 AP</span>
     <span class="kb-quick-desc">고장 모드의 심각도·발생도·검출도를 점수화해 처방 우선순위를 고른다</span>
   </a>
-  <a class="kb-quick kb-quick--navy" href="/Reliability-Engineering/02-수명·정비주기/01-Weibull-심화-확률도-경쟁위험-혼합분포/">
+  <a class="kb-quick kb-quick--navy" href="/Reliability-Engineering/02-수명·정비주기/01-Weibull-심화-확률도-경쟁위험-혼합분포">
     <span class="kb-quick-cat">Reliability · 02 수명</span>
     <span class="kb-quick-title">Weibull 심화 — β·η 읽는 법</span>
     <span class="kb-quick-desc">확률도·경쟁 위험·혼합 Weibull로 같은 η 다른 β를 구분한다</span>
   </a>
-  <a class="kb-quick kb-quick--teal" href="/Data--and--Statistics/02-데이터-품질·결측/01-정비-데이터-결함-9종-처리원칙/">
+  <a class="kb-quick kb-quick--teal" href="/Data--and--Statistics/02-데이터-품질·결측/01-정비-데이터-결함-9종-처리원칙">
     <span class="kb-quick-cat">Data · 02 품질</span>
     <span class="kb-quick-title">정비 데이터 결함 9종</span>
     <span class="kb-quick-desc">현장 정비 기록이 어긋나는 9가지 유형과 처리 원칙</span>
   </a>
-  <a class="kb-quick kb-quick--teal" href="/Data--and--Statistics/03-인과추론·실험설계/02-DAG-교란-매개-충돌/">
+  <a class="kb-quick kb-quick--teal" href="/Data--and--Statistics/03-인과추론·실험설계/02-DAG-교란-매개-충돌">
     <span class="kb-quick-cat">Data · 03 인과</span>
     <span class="kb-quick-title">DAG — 교란·매개·충돌</span>
     <span class="kb-quick-desc">무엇을 통제하고 무엇을 통제하면 안 되는지 그래프로 가른다</span>
   </a>
-  <a class="kb-quick kb-quick--amber" href="/Side-Lab/03-야구-시뮬레이션/KBO-MLB-삼진보정-및-타구물리/">
+  <a class="kb-quick kb-quick--amber" href="/Side-Lab/03-야구-시뮬레이션/KBO-MLB-삼진보정-및-타구물리">
     <span class="kb-quick-cat">Sports DS · Side Lab 03</span>
     <span class="kb-quick-title">KBO→MLB 삼진 보정 1.52배 vs 1.0배</span>
     <span class="kb-quick-desc">10명·5,074타석 실측, 부트스트랩 90% 구간, 무보정 직대결 관점</span>
