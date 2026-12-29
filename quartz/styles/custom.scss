@@ -882,7 +882,7 @@ footer {
   }
 }
 
-.kb-flow-node {
+a.kb-flow-node {
   flex: 1 1 0;
   min-width: 0;
   position: relative;
@@ -940,14 +940,14 @@ footer {
 }
 
 .kb-flow-name {
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   font-weight: 700;
   color: var(--kb-ink);
   line-height: 1.35;
 }
 
 .kb-flow-meta {
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   color: var(--kb-muted);
   line-height: 1.4;
 }
@@ -1035,7 +1035,7 @@ footer {
   }
 }
 
-.kb-quick {
+a.kb-quick {
   position: relative;
   display: flex;
   flex-direction: column;
