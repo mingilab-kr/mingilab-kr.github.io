@@ -4,10 +4,15 @@ description: "통계·신뢰성·데이터 분석 노트 — Reliability Enginee
 ---
 
 <div class="kb-hero">
+  <img class="kb-hero-photo" src="/assets/media/hero-alps.jpg" alt="" loading="eager" />
+  <div class="kb-hero-overlay" aria-hidden="true"></div>
   <div class="kb-hero-grid" aria-hidden="true"></div>
   <div class="kb-hero-content">
     <div class="kb-hero-eyebrow"><span class="kb-hero-dot"></span>RESEARCH NOTES</div>
-    <div class="kb-hero-title">밍기랩</div>
+    <div class="kb-hero-id">
+      <img class="kb-hero-avatar" src="/assets/media/avatar.jpg" alt="밍기랩 프로필" width="72" height="72" />
+      <div class="kb-hero-title">밍기랩</div>
+    </div>
     <p class="kb-hero-tagline">통계·신뢰성·데이터 분석 노트</p>
     <div class="kb-badges">
       <span class="kb-badge"><b>4</b> Tracks</span>
