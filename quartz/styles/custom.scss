@@ -80,7 +80,7 @@ body {
 }
 
 .page {
-  max-width: 1240px;
+  max-width: 1520px;
 }
 
 article {
@@ -840,13 +840,13 @@ footer {
     display: inline-flex;
     align-items: center;
     gap: 0.3rem;
-    font-size: 0.77rem;
+    font-size: 0.75rem;
     font-weight: 500;
     color: var(--darkgray);
     background: var(--kb-surface);
     border: 1px solid var(--kb-card-border);
     border-radius: 999px;
-    padding: 0.26rem 0.68rem;
+    padding: 0.24rem 0.6rem;
     line-height: 1.4;
     text-decoration: none;
     transition:
