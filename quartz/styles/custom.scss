@@ -27,7 +27,7 @@ h3 {
 }
 
 table {
-  font-size: 0.9rem;
+  font-size: 0.84rem;
   width: 100%;
 }
 
@@ -38,8 +38,12 @@ th {
 
 td,
 th {
-  padding: 0.45rem 0.6rem;
+  padding: 0.4rem 0.5rem;
   vertical-align: top;
+}
+
+.table-container {
+  overflow-x: auto;
 }
 
 blockquote {
