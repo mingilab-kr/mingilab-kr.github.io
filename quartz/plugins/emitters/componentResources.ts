@@ -156,22 +156,6 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
 
       document.head.appendChild(goatcounterScript);
     `)
-    componentResources.afterDOMLoaded.push(`
-      async function loadMingiVisitors() {
-        const badge = document.getElementById('kb-visitor-badge');
-        if (!badge) return;
-        const homeEl = document.getElementById('kb-home-cnt');
-        try {
-          const res = await fetch('https://${cfg.analytics.websiteId}.${cfg.analytics.host ?? "goatcounter.com"}/counter/%2F.json');
-          if (!res.ok) return;
-          const data = await res.json();
-          if (homeEl) homeEl.textContent = data.count_unique ?? data.count ?? '0';
-          badge.hidden = false;
-        } catch (_e) {}
-      }
-      loadMingiVisitors();
-      document.addEventListener('nav', loadMingiVisitors);
-    `)
   } else if (cfg.analytics?.provider === "posthog") {
     componentResources.afterDOMLoaded.push(`
       const posthogScript = document.createElement("script");
