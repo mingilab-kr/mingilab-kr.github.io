@@ -10,11 +10,13 @@ modified: 2026-12-29
 
 숏폼 채널 3개를 소비자 반응·후킹·포맷을 테스트하는 실험장으로 쓴다. 목적은 조회수 자랑이 아니라 **실측을 보고 다음 편의 변수 하나만 바꾸는 것**이다.
 
-| 채널 | 채널 ID | 주제 | 포맷 | 슬롯 |
-|---|---|---|---|---|
-| [한타석랩](https://www.youtube.com/channel/UCxYKJFQQd95_GB8Z7zhgftg) | `UCxYKJFQQd95_GB8Z7zhgftg` | KBO 타자 vs MLB 투수 1:1 한 타석 | 35∼50초 · 1080×1920 · 30fps | 07:00 |
-| [모르면손해보는돈](https://www.youtube.com/channel/UCG_iuoWD9r0iVNfKyz_z3wA) | `UCG_iuoWD9r0iVNfKyz_z3wA` | 생활 법령·최저임금·주휴수당·전월세 | 34∼35초 · 1080×1920 · 30fps | 13:00 |
-| [철학의힘](https://www.youtube.com/channel/UCDvIWg5srmW-GCUNGEQAlPw) | `UCDvIWg5srmW-GCUNGEQAlPw` | 마르쿠스 아우렐리우스·니체·에픽테토스 등 | 27∼33초 · 1080×1920 · 30fps | 19:00 |
+| 채널 | 주제 | 포맷 | 슬롯 |
+|---|---|---|---|
+| [한타석랩](https://www.youtube.com/channel/UCxYKJFQQd95_GB8Z7zhgftg) | KBO 타자 vs MLB 투수 1:1 한 타석 | 35∼50초 · 1080×1920 · 30fps | 07:00 |
+| [모르면손해보는돈](https://www.youtube.com/channel/UCG_iuoWD9r0iVNfKyz_z3wA) | 생활 법령·최저임금·주휴수당·전월세 | 34∼35초 · 1080×1920 · 30fps | 13:00 |
+| [철학의힘](https://www.youtube.com/channel/UCDvIWg5srmW-GCUNGEQAlPw) | 마르쿠스 아우렐리우스·니체·에픽테토스 등 | 27∼33초 · 1080×1920 · 30fps | 19:00 |
+
+채널 ID: 한타석랩 `UCxYKJFQQd95_GB8Z7zhgftg` · 모르면손해보는돈 `UCG_iuoWD9r0iVNfKyz_z3wA` · 철학의힘 `UCDvIWg5srmW-GCUNGEQAlPw`
 
 채널별 제작 로직은 따로 적었다. → [[한타석랩-로직|한타석랩 로직]] · [[철학의힘-로직|철학의힘 로직]] · [[모르면손해보는돈-로직|모르면손해보는돈 로직]]
 
