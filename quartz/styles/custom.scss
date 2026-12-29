@@ -1,0 +1,126 @@
+@use "./base.scss";
+
+// Deep navy / white reading theme for MINGI NOTES
+
+body {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.page {
+  max-width: 1180px;
+}
+
+article {
+  line-height: 1.78;
+  font-size: 0.98rem;
+}
+
+h1.article-title {
+  letter-spacing: -0.01em;
+  font-weight: 700;
+}
+
+h2,
+h3 {
+  letter-spacing: -0.01em;
+}
+
+table {
+  font-size: 0.9rem;
+  width: 100%;
+}
+
+th {
+  background: var(--lightgray);
+  font-weight: 600;
+}
+
+td,
+th {
+  padding: 0.45rem 0.6rem;
+  vertical-align: top;
+}
+
+blockquote {
+  border-left: 3px solid var(--secondary);
+  background: var(--highlight);
+  padding: 0.55rem 0.9rem;
+  margin: 1rem 0;
+  border-radius: 0 6px 6px 0;
+}
+
+pre {
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+
+code {
+  font-size: 0.88em;
+}
+
+.callout {
+  border-radius: 8px;
+}
+
+// recent notes block on the home page
+.recent-notes {
+  margin-bottom: 2.2rem;
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid var(--lightgray);
+
+  > h3 {
+    margin-top: 0;
+    font-size: 1.05rem;
+    color: var(--secondary);
+    letter-spacing: 0.02em;
+  }
+
+  .recent-ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem 1.4rem;
+
+    @media all and (max-width: 800px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .recent-li {
+    padding: 0.5rem 0;
+    border-bottom: 1px dashed var(--lightgray);
+  }
+
+  .desc h3 {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.45;
+  }
+
+  .meta {
+    margin: 0.25rem 0 0 0;
+    font-size: 0.8rem;
+    color: var(--gray);
+  }
+}
+
+// explorer: keep open folders compact for the 3-section layout
+.explorer .folder-container .folder-outer .folder-ul {
+  margin-top: 0.1rem;
+}
+
+.explorer li > a {
+  line-height: 1.45;
+}
+
+// mermaid diagrams readable on narrow screens
+.mermaid {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+// footer subtle
+footer {
+  font-size: 0.82rem;
+  color: var(--gray);
+}
