@@ -18,6 +18,12 @@ description: "통계·신뢰성·데이터 분석 노트 — Reliability Enginee
       <span class="kb-badge"><b>4</b> Tracks</span>
       <span class="kb-badge"><b>12</b> Chapters</span>
       <span class="kb-badge"><b>47</b> Notes</span>
+      <span class="kb-badge kb-badge--live" id="kb-visitor-badge" hidden>
+        <span class="kb-live-dot" aria-hidden="true"></span>
+        <span>Today <b id="kb-today-cnt">-</b></span>
+        <span class="kb-sep" aria-hidden="true">·</span>
+        <span>Total <b id="kb-total-cnt">-</b></span>
+      </span>
     </div>
   </div>
 </div>

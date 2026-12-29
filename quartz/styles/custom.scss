@@ -1229,6 +1229,31 @@ a.kb-quick {
   --kb-hub-color: var(--kb-amber);
 }
 
+.kb-badge--live {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border-color: rgba(45, 212, 191, 0.45) !important;
+  background: rgba(13, 33, 51, 0.62) !important;
+  font-variant-numeric: tabular-nums;
+}
+
+.kb-badge--live[hidden] {
+  display: none !important;
+}
+
+.kb-live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #2dd4bf;
+  box-shadow: 0 0 0 3px rgba(45, 212, 191, 0.24);
+}
+
+.kb-sep {
+  opacity: 0.5;
+}
+
 .kb-flow-divider {
   flex: 0 0 1px;
   align-self: stretch;
