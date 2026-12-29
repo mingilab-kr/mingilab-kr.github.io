@@ -26,6 +26,11 @@ modified: 2026-12-29
 
 P-F 간격은 Weibull이 아니라 **현장 데이터(징후 감지 → 고장까지 걸린 시간)나 제조사·문헌 값**으로 정한다. 그래서 CBM 주기와 시간기준 교체 주기는 완전히 다른 논리로 정해진다.
 
+<figure class="kb-chart">
+  <img src="/assets/charts/pf_interval.png" alt="P-F 간격과 조건 점검 주기 다이어그램 — 성능 저하 곡선 위 P(잠재고장 감지)에서 F(기능고장)까지 P-F 간격 28일, 점검 주기 P-F/2 = 14일 영역 표시" loading="lazy">
+  <figcaption>성능 저하 곡선 위에서 징후가 감지되는 P와 기능고장 F를 표시한 예시. P-F 간격의 절반(P-F/2)마다 점검하면 징후를 놓치지 않고 대응할 시간이 남는다.</figcaption>
+</figure>
+
 ## 비용 최적 교체 주기 (Age replacement model)
 
 β>1인 부품은 일찍 바꿀수록 고장은 줄지만 교체 비용이 늘어난다. 그 균형점을 찾는다.

@@ -9,6 +9,21 @@ modified: 2026-12-29
 
 모델을 잘 만드는 것보다 먼저 "무엇이 고장인가, 수리 후 부품은 어떤 상태인가, 이 결과로 PM을 어떻게 바꾸는가"를 표준 언어로 말할 수 있어야 결과가 현장에 붙는다. 이 대분류는 2권 신뢰성 공학 Core를 두 갈래로 나눠 둔 것이다.
 
+<div class="kb-hub-grid">
+  <div class="kb-hub-card kb-hub-card--navy">
+    <span class="kb-hub-num">CHAPTER 01</span>
+    <div class="kb-hub-title"><a href="/Reliability-Engineering/01-Core-개념·기준/">Core 개념·기준</a></div>
+    <p class="kb-hub-desc">수리불가/수리가능, 고장 3계층, Nowlan &amp; Heap 6패턴, FMEA·FMECA(RPN vs AP), RCM 결정 로직, ISO 14224·마감코드.</p>
+    <span class="kb-hub-meta">3 Notes · 2권 1∼4장</span>
+  </div>
+  <div class="kb-hub-card kb-hub-card--navy">
+    <span class="kb-hub-num">CHAPTER 02</span>
+    <div class="kb-hub-title"><a href="/Reliability-Engineering/02-수명·정비주기/">수명·정비주기</a></div>
+    <p class="kb-hub-desc">Weibull 확률도·경쟁 위험·혼합 분포, HPP·NHPP·재생·GRP, P-F 간격·비용 모델, RAM·RBD·FTA.</p>
+    <span class="kb-hub-meta">3 Notes · 2권 5∼8장</span>
+  </div>
+</div>
+
 | 소분류 | 범위 | 핵심 질문 |
 |---|---|---|
 | [[Reliability Engineering/01 Core 개념·기준/index|01 Core 개념·기준]] | 2권 1∼4장 | 무엇을 고장으로 부르고, 어떤 원인에 어떤 처방을 고를 것인가 |

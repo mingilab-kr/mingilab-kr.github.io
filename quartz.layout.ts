@@ -13,24 +13,9 @@ export const sharedPageComponents: SharedLayout = {
   }),
 }
 
-const isIndex = (page: { fileData: { slug?: string } }) => page.fileData.slug === "index"
-
 // components for pages that display a single page (e.g. a single note)
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
-    Component.ConditionalRender({
-      component: Component.RecentNotes({
-        title: "최근 노트",
-        limit: 8,
-        showTags: false,
-        linkToMore: false,
-        filter: (f) =>
-          !!f.slug &&
-          f.slug !== "index" &&
-          !f.slug.endsWith("/index"),
-      }),
-      condition: isIndex,
-    }),
     Component.ConditionalRender({
       component: Component.Breadcrumbs(),
       condition: (page) => page.fileData.slug !== "index",
@@ -40,7 +25,7 @@ export const defaultContentPageLayout: PageLayout = {
       condition: (page) => page.fileData.slug !== "index",
     }),
     Component.ConditionalRender({
-      component: Component.ContentMeta(),
+      component: Component.ContentMeta({ showReadingTime: true, showComma: true }),
       condition: (page) => page.fileData.slug !== "index",
     }),
     Component.ConditionalRender({
@@ -62,14 +47,36 @@ export const defaultContentPageLayout: PageLayout = {
       ],
     }),
     Component.Explorer({
-      title: "탐색기",
-      folderDefaultState: "open",
-      folderClickBehavior: "link",
+      title: "지식 탐색기",
+      // progressive drill-down: all folders start collapsed (4 tracks → chapters → notes)
+      folderDefaultState: "collapsed",
+      folderClickBehavior: "collapse",
       useSavedState: true,
     }),
   ],
   right: [
-    Component.Graph(),
+    Component.Graph({
+      localGraph: {
+        depth: 1,
+        scale: 1.05,
+        repelForce: 0.6,
+        centerForce: 0.3,
+        linkDistance: 32,
+        fontSize: 0.55,
+        opacityScale: 1,
+        showTags: false,
+      },
+      globalGraph: {
+        depth: -1,
+        scale: 0.85,
+        repelForce: 0.35,
+        centerForce: 0.25,
+        linkDistance: 22,
+        fontSize: 0.45,
+        opacityScale: 1,
+        showTags: false,
+      },
+    }),
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
   ],
@@ -91,9 +98,9 @@ export const defaultListPageLayout: PageLayout = {
       ],
     }),
     Component.Explorer({
-      title: "탐색기",
-      folderDefaultState: "open",
-      folderClickBehavior: "link",
+      title: "지식 탐색기",
+      folderDefaultState: "collapsed",
+      folderClickBehavior: "collapse",
       useSavedState: true,
     }),
   ],

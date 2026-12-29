@@ -35,6 +35,11 @@ $$
 
 45일에 중도절단된 1개는 45일까지는 위험 집합에 있었고($n=6$), 그 뒤로 빠진다(60일의 $n=4$). 80일 중도절단도 같은 방식이다.
 
+<figure class="kb-chart">
+  <img src="/assets/charts/km_survival.png" alt="Kaplan-Meier 생존곡선 2그룹 비교 — 개선 전(코랄) vs 개선 후(틸) 계단형 곡선, 중도절단 + 마커, Log-rank 검정 결과" loading="lazy">
+  <figcaption>예시 데이터의 Kaplan-Meier 곡선. 고장 시점마다 계단처럼 떨어지고, 중도절단(+)은 곡선을 내리지 않고 이후 위험 집합에서만 뺀다. 두 곡선의 차이는 Log-rank로 검정한다.</figcaption>
+</figure>
+
 ## Log-rank 검정
 
 두 그룹(예: 공급사 A, B)의 생존곡선이 통계적으로 다른지 검정한다. 각 고장 시점에서 "그룹별 기대 고장 수"와 "실제 고장 수"의 차이를 누적한다.

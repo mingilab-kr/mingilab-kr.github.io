@@ -9,6 +9,27 @@ modified: 2026-12-29
 
 모델을 띄우는 것에서 끝내지 않는다. 라벨이 적어도 돌아가는 분류, 센서 신호에서 고장을 읽는 법, 그 결과를 현장이 매일 여는 화면과 재실행 체계까지 묶는다.
 
+<div class="kb-hub-grid">
+  <div class="kb-hub-card kb-hub-card--indigo">
+    <span class="kb-hub-num">CHAPTER 01</span>
+    <div class="kb-hub-title"><a href="/AI--and--Automation/01-정비기록-NLP·LLM/">정비기록 NLP·LLM</a></div>
+    <p class="kb-hub-desc">Weak supervision·Active learning, 전처리·표현(TF-IDF·임베딩), 규칙 → Transformer → LLM 단계별 분류, 정밀도·재현율·kappa.</p>
+    <span class="kb-hub-meta">4 Notes · 3권 8∼11장</span>
+  </div>
+  <div class="kb-hub-card kb-hub-card--indigo">
+    <span class="kb-hub-num">CHAPTER 02</span>
+    <div class="kb-hub-title"><a href="/AI--and--Automation/02-신뢰성-ML·PdM·DL/">신뢰성 ML·PdM·DL</a></div>
+    <p class="kb-hub-desc">Kaplan-Meier·Log-rank, Cox 비례위험, Frailty·AFT, 계층 Bayesian, 이상감지, 신호처리, DL·RUL, 경보 운영.</p>
+    <span class="kb-hub-meta">7 Notes · 4권 1∼10장</span>
+  </div>
+  <div class="kb-hub-card kb-hub-card--indigo">
+    <span class="kb-hub-num">CHAPTER 03</span>
+    <div class="kb-hub-title"><a href="/AI--and--Automation/03-Data-Product·MLOps/">Data Product·MLOps</a></div>
+    <p class="kb-hub-desc">원천→정제→분석 마트 3계층, Data Product·의사결정 도구, 드리프트·PSI, 재실행·모니터링·피드백 루프.</p>
+    <span class="kb-hub-meta">3 Notes · 5권 8∼10장</span>
+  </div>
+</div>
+
 | 소분류 | 범위 | 핵심 질문 |
 |---|---|---|
 | [[AI & Automation/01 정비기록 NLP·LLM/index|01 정비기록 NLP·LLM]] | 3권 8∼11장 | 텍스트로 적힌 정비 기록에서 고장 부위·원인을 얼마나 믿을 만하게 뽑나 |

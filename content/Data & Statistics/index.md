@@ -9,6 +9,27 @@ modified: 2026-12-29
 
 숫자를 그대로 옮겨 적지 않는다. 이 값이 어떤 분포 가정 위에 있고, 어떤 빈칸을 추론으로 채웠고, "바꿨더니 줄었다"를 무엇으로 보이는지까지 남긴다.
 
+<div class="kb-hub-grid">
+  <div class="kb-hub-card kb-hub-card--teal">
+    <span class="kb-hub-num">CHAPTER 01</span>
+    <div class="kb-hub-title"><a href="/Data--and--Statistics/01-확률·통계-기초/">확률·통계 기초</a></div>
+    <p class="kb-hub-desc">PDF/CDF/R(t)/h(t), MLE·중도절단, 신뢰구간·Bootstrap·Wilson, 가설검정·다중검정(BH), 건수 GLM, Bayesian, Python/SQL 패턴.</p>
+    <span class="kb-hub-meta">7 Notes · 1권 1∼8장</span>
+  </div>
+  <div class="kb-hub-card kb-hub-card--teal">
+    <span class="kb-hub-num">CHAPTER 02</span>
+    <div class="kb-hub-title"><a href="/Data--and--Statistics/02-데이터-품질·결측/">데이터 품질·결측</a></div>
+    <p class="kb-hub-desc">정비 데이터 결함 9종과 처리 원칙, MCAR·MAR·MNAR, 기록 관행 변화 탐지, record linkage, 규칙·대체·검증.</p>
+    <span class="kb-hub-meta">7 Notes · 3권 1∼7장</span>
+  </div>
+  <div class="kb-hub-card kb-hub-card--teal">
+    <span class="kb-hub-num">CHAPTER 03</span>
+    <div class="kb-hub-title"><a href="/Data--and--Statistics/03-인과추론·실험설계/">인과추론·실험설계</a></div>
+    <p class="kb-hub-desc">잠재 결과, DAG(교란·매개·충돌), DiD·ITS·SCCS, 매칭·성향점수, 실험 설계(검정력·표본 수).</p>
+    <span class="kb-hub-meta">4 Notes · 5권 1∼7장</span>
+  </div>
+</div>
+
 | 소분류 | 범위 | 핵심 질문 |
 |---|---|---|
 | [[Data & Statistics/01 확률·통계 기초/index|01 확률·통계 기초]] | 1권 1∼8장 | 이 숫자는 어떤 분포·추정·불확실성 위에 있나 |
