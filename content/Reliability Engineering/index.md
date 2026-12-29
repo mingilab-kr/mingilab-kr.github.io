@@ -1,6 +1,6 @@
 ---
 title: "Reliability Engineering"
-description: "고장 정의·기준(1∼4장)과 수명·주기 판단(5∼8장) — 신뢰성 공학 Core 노트."
+description: "고장 정의·기준(1∼4장)과 수명·주기 판단(5∼8장) — 신뢰성 기반 전략적 유지보수 Core 노트."
 ---
 
 <div class="kb-hub-grid">

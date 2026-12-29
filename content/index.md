@@ -44,7 +44,7 @@ description: "통계·신뢰성·데이터 분석 노트 — Reliability Enginee
       <span class="kb-track-badge">01 · 6 Notes</span>
     </div>
     <div class="kb-track-title"><a class="kb-track-link" href="/Reliability-Engineering/">Reliability Engineering</a></div>
-    <p class="kb-track-sub">신뢰성 공학 Core — 고장 정의에서 정비 주기까지</p>
+    <p class="kb-track-sub">신뢰성 기반 전략적 유지보수 — 고장 정의에서 정비 주기까지</p>
     <p class="kb-track-desc">수리불가·수리가능과 고장 3계층, FMEA·FMECA·RCM·ISO 14224, Weibull·NHPP·P-F·RAM.</p>
     <div class="kb-chips">
       <a href="/Reliability-Engineering/01-Core-개념·기준/">Core 개념·기준 <em>3</em></a>
