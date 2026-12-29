@@ -22,6 +22,7 @@ description: "Baseball Analytics · Sabermetrics — Plate-Appearance Markov Mod
 
 - [[야구-한타석-확률모델-로직|Plate-Appearance Markov Model — 한 타석 확률 모델]] — 시드 단일 추첨, Platoon/Pitch-Type Split, Count-State Transition, 타석 결말 마르코프 계산
 - [[KBO-MLB-삼진보정-및-타구물리|League Translation Factor — KBO→MLB 삼진 보정과 타구 물리]] — 1.52배 산출 근거와 불확실성, 민감도 분석, 무보정 1.0배 관점, Batted-Ball Physics
+- [[Weibull-x-Baseball-Analytics|Weibull × Baseball Analytics — 생존분석의 야구 적용]] — 무부상·복귀·커리어·투수 교체(TTO)·슬럼프에 형상모수(β)·중도절단·경쟁 위험 대응
 
 ## 핵심 원칙
 

@@ -1229,6 +1229,20 @@ a.kb-quick {
   --kb-hub-color: var(--kb-amber);
 }
 
+.kb-flow-divider {
+  flex: 0 0 1px;
+  align-self: stretch;
+  margin: 0.35rem 0.45rem;
+  border-left: 1.5px dashed var(--lightgray);
+
+  @media all and (max-width: 900px) {
+    flex: 0 0 1px;
+    margin: 0.25rem 0;
+    border-left: none;
+    border-top: 1.5px dashed var(--lightgray);
+  }
+}
+
 // mermaid diagrams readable on narrow screens
 .mermaid {
   max-width: 100%;

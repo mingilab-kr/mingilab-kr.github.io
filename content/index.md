@@ -17,7 +17,7 @@ description: "통계·신뢰성·데이터 분석 노트 — Reliability Enginee
     <div class="kb-badges">
       <span class="kb-badge"><b>4</b> Tracks</span>
       <span class="kb-badge"><b>12</b> Chapters</span>
-      <span class="kb-badge"><b>46</b> Notes</span>
+      <span class="kb-badge"><b>47</b> Notes</span>
     </div>
   </div>
 </div>
@@ -79,7 +79,7 @@ description: "통계·신뢰성·데이터 분석 노트 — Reliability Enginee
   <div class="kb-track kb-track--amber">
     <div class="kb-track-head">
       <span class="kb-track-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5.2 8.3A2 2 0 0 0 6.5 21h11a2 2 0 0 0 1.7-3.7L14 9V3"/><path d="M8.5 15h7"/></svg></span>
-      <span class="kb-track-badge">04 · 8 Notes</span>
+      <span class="kb-track-badge">04 · 9 Notes</span>
     </div>
     <div class="kb-track-title"><a class="kb-track-link" href="/Side-Lab/">Side Lab</a></div>
     <p class="kb-track-sub">Baseball Analytics · 영상 제작 연습 · 숏츠 자동화</p>
@@ -87,7 +87,7 @@ description: "통계·신뢰성·데이터 분석 노트 — Reliability Enginee
     <div class="kb-chips">
       <a href="/Side-Lab/01-숏폼-Trial--and--Error/">숏폼 Trial &amp; Error <em>1</em></a>
       <a href="/Side-Lab/02-채널별-실험-기록/">채널별 실험 기록 <em>3</em></a>
-      <a href="/Side-Lab/03-야구-시뮬레이션/">야구 시뮬레이션 <em>2</em></a>
+      <a href="/Side-Lab/03-야구-시뮬레이션/">야구 시뮬레이션 <em>3</em></a>
       <a href="/Side-Lab/04-콘텐츠-자동화/">콘텐츠 자동화 <em>2</em></a>
     </div>
   </div>
@@ -98,31 +98,29 @@ description: "통계·신뢰성·데이터 분석 노트 — Reliability Enginee
   <span class="kb-section-index">02</span>
   <div>
     <div class="kb-h2">4-Track Overview</div>
-    <p class="kb-section-sub">기초 통계 → 신뢰성 기준 → 데이터·ML → 실험</p>
+    <p class="kb-section-sub">Core 3트랙(독립 참조) · Side Lab(별도 적용 트랙)</p>
   </div>
 </div>
 
 <div class="kb-flow">
   <a class="kb-flow-node kb-flow-node--navy" href="/Reliability-Engineering/">
-    <span class="kb-flow-num">01</span>
+    <span class="kb-flow-num">CORE 01</span>
     <span class="kb-flow-name">Reliability Engineering</span>
     <span class="kb-flow-meta">고장 정의 · 수명 · 주기</span>
   </a>
-  <span class="kb-flow-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
   <a class="kb-flow-node kb-flow-node--teal" href="/Data--and--Statistics/">
-    <span class="kb-flow-num">02</span>
+    <span class="kb-flow-num">CORE 02</span>
     <span class="kb-flow-name">Data &amp; Statistics</span>
     <span class="kb-flow-meta">분포 · 품질 · 인과</span>
   </a>
-  <span class="kb-flow-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
   <a class="kb-flow-node kb-flow-node--indigo" href="/AI--and--Automation/">
-    <span class="kb-flow-num">03</span>
+    <span class="kb-flow-num">CORE 03</span>
     <span class="kb-flow-name">AI &amp; Automation</span>
     <span class="kb-flow-meta">NLP · PdM · MLOps</span>
   </a>
-  <span class="kb-flow-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  <span class="kb-flow-divider" aria-hidden="true"></span>
   <a class="kb-flow-node kb-flow-node--amber" href="/Side-Lab/">
-    <span class="kb-flow-num">04</span>
+    <span class="kb-flow-num">APPLIED</span>
     <span class="kb-flow-name">Side Lab</span>
     <span class="kb-flow-meta">Baseball Analytics · 제작 실험</span>
   </a>
