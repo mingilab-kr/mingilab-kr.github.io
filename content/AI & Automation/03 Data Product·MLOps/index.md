@@ -1,13 +1,10 @@
 ---
 title: "03 Data Product·MLOps"
 description: "5권 8∼10장 — 데이터 아키텍처(원천→정제→마트), Data Product·의사결정 도구, MLOps(드리프트·재실행·모니터링)."
-created: 2026-12-29
-modified: 2026-12-29
 ---
 
 # 03 Data Product·MLOps
 
-5권 8∼10장. 분석 결과를 현장이 실제로 쓰는 도구와 체계로 만드는 구간이다. 질문 하나에 화면 하나, 결론 먼저 근거는 클릭 한 번 뒤, 그리고 계속 맞게 유지하는 재실행·모니터링.
 
 ## 노트
 
@@ -23,8 +20,8 @@ modified: 2026-12-29
 flowchart TD
   R["원천 Raw<br/>CMMS 추출·작업시간·부품·자산 마스터·센서<br/>수정 금지, 적재 이력"] --> S["정제 Staging / Core<br/>이벤트·자산 매핑·고장 모드·제외 플래그<br/>규칙·추론 출처 컬럼"]
   S --> M["분석 마트 Mart<br/>모드별 Pareto·수명 구간·Weibull 결과·결정 매트릭스"]
-  M --> D["Data Product<br/>현장 우선순위 목록 · 관리자 결정 매트릭스<br/>분석가 상세 · 경영진 KPI"]
-  D --> F["현장 피드백<br/>WO 마감·검수 결과"]
+  M --> D["Data Product<br/>실무 우선순위 목록 · 관리자 결정 매트릭스<br/>분석가 상세 · 경영진 KPI"]
+  D --> F["실무 피드백<br/>WO 마감·검수 결과"]
   F --> S
   M --> O["MLOps 모니터링<br/>드리프트(PSI)·정기 재실행·검증"]
   O --> S

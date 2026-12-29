@@ -2,19 +2,16 @@
 title: "04 이상 감지 — EWMA·CUSUM·Isolation Forest"
 description: "관리도 EWMA·CUSUM, 과분산 주의, Isolation Forest, Survival ML과 C-index. 4권 5장."
 tags: [AnomalyDetection, EWMA, CUSUM, IsolationForest]
-created: 2026-12-29
-modified: 2026-12-29
 ---
 
 # 04 이상 감지 — EWMA·CUSUM·Isolation Forest
 
-4권 5장. "이번 달 고장이 비정상적으로 많은가?", "동종 대비 유독 많은 자산인가?", "여러 운영 지표의 조합이 이상한가?"에 답하는 도구들.
 
 ## 무엇을 감지하나
 
 | 대상 | 질문 | 방법 |
 |---|---|---|
-| 설비 유형의 월별 고장률 | 이번 달 고장이 비정상적으로 많은가? | 관리도(EWMA, CUSUM), 음이항 기반 경계 |
+| 시스템 유형의 월별 고장률 | 이번 달 고장이 비정상적으로 많은가? | 관리도(EWMA, CUSUM), 음이항 기반 경계 |
 | 자산별 누적 고장 | 동종 대비 유독 많은가? | 음이항·경험적 베이즈 bad actor |
 | 다변량 운영 지표 | 여러 지표 조합이 이상한가? | Isolation Forest, Autoencoder |
 
@@ -82,12 +79,6 @@ df["anomaly"] = iso.predict(X) == -1
 
 실무 조언: 정비 기록만으로는 Cox·Weibull 대비 ML의 이득이 작은 경우가 많다. 공변량이 많고 관계가 복잡할 때 쓰고, 반드시 Cox와 C-index로 비교한다.
 
-## 자주 하는 실수
-
-- **과분산을 무시한 포아송 한계를 쓰기.** 경보가 너무 잦아 현장이 무시한다.
-- **EWMA의 $\lambda$를 데이터 길이와 무관하게 고정하기.** 변화 감지 속도와 노이즈 민감도가 바뀐다.
-- **Isolation Forest의 `contamination`을 근거 없이 정하기.** 과거 라벨·검수 결과로 정한다.
-- **ML 모델을 Cox와 비교하지 않고 "더 좋다"고 말하기.** C-index로 같은 데이터에서 비교한다.
 
 ## 체크포인트
 

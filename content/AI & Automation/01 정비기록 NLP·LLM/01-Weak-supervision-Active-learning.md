@@ -2,20 +2,17 @@
 title: "01 Weak supervision · Active learning"
 description: "라벨링 함수와 라벨 모델, 불확실한 건만 묻는 능동 학습, 검수 표본 설계. 3권 8장."
 tags: [NLP, WeakSupervision, ActiveLearning]
-created: 2026-12-29
-modified: 2026-12-29
 ---
 
 # 01 Weak supervision · Active learning
 
-3권 8장. 머신러닝으로 분류하려면 정답(라벨) 데이터가 필요하다. 하지만 현업 담당자에게 수천 건 라벨링을 부탁할 수는 없다. 사람의 검수를 가장 효율적으로 쓰는 두 가지 방법이다.
 
 ## Weak supervision (약한 지도학습)
 
 정답 대신 불완전한 규칙 여러 개(labeling function)를 만들고, 그 규칙들의 투표를 확률적으로 합쳐 학습 데이터를 만든다(Snorkel 방식).
 
 ```
-LF1: 노트 '원인'에 "베어링" 있음            → Part = Bearing
+LF1: 노트 '원인'에 "부품" 있음            → Part = Bearing
 LF2: 마감코드 문제 = CONVEYOR & 조치 = 교체 & 부품출고에 벨트 → Part = Belt
 LF3: 설명에 "사행"                          → Part = Belt
 LF4: 노트에 "씰"                            → Part = Mechanical Seal
@@ -62,12 +59,6 @@ uncertain = X_unlabeled.iloc[np.argsort(proba)[:50]]     # 확신이 낮은 50�
 
 세 목적을 한 표본으로 다 하려면 안 된다. 전체 정확도용 무작위 표본과 소수 범주 보강용 층화 표본을 따로 뽑는다.
 
-## 자주 하는 실수
-
-- **약한 라벨을 정답처럼 쓰기.** 라벨 모델의 확률을 남기고, 평가는 사람이 라벨링한 표본으로 한다.
-- **무작위로만 라벨링하기.** 같은 공수라면 불확실한 건을 먼저 묻는다.
-- **전체 정확도 표본만 뽑기.** 작은 범주가 표본에 거의 안 들어와 평가가 안 된다.
-- **규칙끼리 충돌하는데 그대로 합치기.** 라벨 모델로 규칙별 정확도를 추정한다.
 
 ## 체크포인트
 

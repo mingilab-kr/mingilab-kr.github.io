@@ -2,13 +2,10 @@
 title: "03 신뢰구간 · Bootstrap · Wilson"
 description: "신뢰구간 해석, Bootstrap과 cluster bootstrap, 비율의 Wilson 구간과 Wald의 실패. 1권 3장."
 tags: [Statistics, ConfidenceInterval, Bootstrap, Wilson]
-created: 2026-12-29
-modified: 2026-12-29
 ---
 
 # 03 신뢰구간 · Bootstrap · Wilson
 
-1권 3장. "β = 1.1"이라는 결과를 보고 마모 고장이라고 결론 내려도 될까? 고장 15건으로 추정한 1.1과 1,500건으로 추정한 1.1은 믿을 수 있는 정도가 다르다. 신뢰구간은 "참값이 이 범위 안에 있을 것"이라는 범위를 함께 알려준다.
 
 ## 신뢰구간 해석 — 자주 틀리는 부분
 
@@ -85,12 +82,6 @@ for k, n in [(12, 40), (3, 5), (0, 10)]:
     print(k, n, round(lo, 3), round(hi, 3))
 ```
 
-## 자주 하는 실수
-
-- **"참값이 이 구간 안에 있을 확률 90%"라고 말하기.** 빈도주의 신뢰구간은 반복의 90%가 참값을 포함한다는 뜻이다. 확률로 말하려면 Bayesian 신용구간을 쓴다.
-- **간격 하나하나를 독립으로 bootstrap하기.** 같은 자산의 간격은 묶여 있다 → cluster bootstrap.
-- **작은 표본에 Wald 구간 쓰기.** 3/5에서 102.9%가 나온다 → Wilson.
-- **고장이 3건 미만인 bootstrap 재표본을 그대로 넣기.** 추정이 안 되는 표본은 건너뛴다.
 
 ## 체크포인트
 

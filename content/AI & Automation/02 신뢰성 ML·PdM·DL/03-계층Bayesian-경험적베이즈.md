@@ -2,13 +2,10 @@
 title: "03 계층 Bayesian · 경험적 베이즈"
 description: "No·Complete·Partial pooling, 계층 Weibull 모델 구조, Gamma–Poisson 경험적 베이즈 축소. 4권 4장."
 tags: [Bayesian, Hierarchical, EmpiricalBayes]
-created: 2026-12-29
-modified: 2026-12-29
 ---
 
 # 03 계층 Bayesian · 경험적 베이즈
 
-4권 4장. 고장 10∼30건짜리 모드가 많다. 각자 따로 Weibull을 적합하면 β 신뢰구간이 너무 넓어 판정을 못 하고, 반대로 전부 합치면 모드 간 차이를 무시하게 된다.
 
 ## 세 가지 선택
 
@@ -21,7 +18,7 @@ modified: 2026-12-29
 ## 계층 Weibull 모델 구조
 
 ```
-상위 (설비군·메커니즘 그룹 g):  μ_g, σ_g        ← 그룹의 평균 log β와 흩어짐
+상위 (시스템군·메커니즘 그룹 g):  μ_g, σ_g        ← 그룹의 평균 log β와 흩어짐
 하위 (고장 모드 m):            log β_m ~ Normal(μ_g, σ_g)
                                log η_m ~ Normal(ν_g, τ_g)
 데이터:                        수명 t ~ Weibull(β_m, η_m), 중도절단 포함
@@ -68,12 +65,6 @@ def eb_rate(y, exposure):
 print(eb_rate(5, 20), eb_rate(5, 200))   # 0.175, 0.0318
 ```
 
-## 자주 하는 실수
-
-- **모드마다 따로 β를 뽑아 "판정 불가"로 끝내기.** partial pooling이나 경험적 베이즈로 축소한다.
-- **모든 모드를 하나로 합치기.** β 차이를 없앤다.
-- **노출이 짧은 자산에 단순 고장률을 그대로 써서 bad actor로 잡기.**
-- **경험적 베이즈를 완전한 Bayesian으로 설명하기.** 사전분포를 데이터 전체에서 추정한 근사다.
 
 ## 체크포인트
 

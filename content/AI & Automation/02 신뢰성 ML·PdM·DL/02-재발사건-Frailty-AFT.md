@@ -2,13 +2,10 @@
 title: "02 재발 사건 — Frailty·AFT"
 description: "Andersen–Gill·PWP·Gap time, Frailty 무작위 효과와 이질성, AFT 가속 수명 모델. 4권 3장."
 tags: [SurvivalAnalysis, RecurrentEvents, Frailty, AFT]
-created: 2026-12-29
-modified: 2026-12-29
 ---
 
 # 02 재발 사건 — Frailty·AFT
 
-4권 3장. 한 설비가 여러 번 고장 나면 같은 설비의 고장들은 서로 독립이 아니다. 이걸 무시하면 "어떤 자산이 원래 자주 고장 난다"는 이질성이 다른 위험 요인 추정을 왜곡한다.
 
 ## 재발 사건 모델
 
@@ -21,7 +18,7 @@ modified: 2026-12-29
 
 ## Frailty (허약성)
 
-같은 설비 유형이라도 어떤 자산은 원래 더 자주 고장 난다(설치 상태, 위치). 이 관측되지 않은 개체 차이를 무작위 효과로 넣은 것이 frailty 모델이다.
+같은 시스템 유형이라도 어떤 자산은 원래 더 자주 고장 난다(설치 상태, 위치). 이 관측되지 않은 개체 차이를 무작위 효과로 넣은 것이 frailty 모델이다.
 
 $$
 h_i(t) = z_i \cdot h_0(t) \cdot \exp(b \cdot x), \qquad z_i \sim \text{Gamma}(\text{평균 } 1,\ \text{분산 } \theta)
@@ -55,12 +52,6 @@ aft.print_summary()      # exp(coef) = 수명 배수
 from lifelines import CoxTimeVaryingFitter
 ```
 
-## 자주 하는 실수
-
-- **같은 설비의 반복 고장을 독립으로 넣기.** frailty·cluster 보정 없이 표준오차가 과소평가된다.
-- **곱셈 회귀(Cox)의 위험비를 "수명 배수"로 바꿔 말하기.** AFT는 $\exp(b)$가 수명 배수다.
-- **frailty의 $\theta$를 "고장률"로 읽기.** 자산 간 이질성의 크기다.
-- **gap time과 calendar time을 섞기.** gap time은 직전 고장부터 다시 잰다.
 
 ## 체크포인트
 

@@ -1,6 +1,6 @@
-# MINGI NOTES
+# 밍기랩
 
-개인 기록 사이트. 데이터의 신뢰성과 의사결정 포인트를 만드는 과정을 적는다.
+통계·신뢰성·데이터 분석 노트 사이트.
 
 - Live: https://aldzp923-art.github.io
 - Built with [Quartz v4](https://quartz.jzhao.xyz/)
@@ -9,11 +9,12 @@
 ## 구조
 
 - `content/` — 노트 마크다운
-  - `Business & Marketing/` — 숏폼 3채널 Trial & Error 로직
-  - `AI & Automation/` — 제작 파이프라인, 음성·렌더링 로직
-  - `Data & Simulation/` — 야구 한 타석 확률 모델, KBO→MLB 삼진 보정, 타구 물리
+  - `Reliability Engineering/` — 신뢰성 공학 Core
+  - `Data & Statistics/` — 확률·통계, 데이터 품질, 인과추론
+  - `AI & Automation/` — 정비기록 NLP·LLM, 신뢰성 ML·PdM·DL, Data Product·MLOps
+  - `Side Lab/` — 야구 시뮬레이션, 영상 제작 연습, 숏츠 자동화
 - `quartz.config.ts`, `quartz.layout.ts` — 사이트 설정
-- `quartz/styles/custom.scss` — 스타일 조정
+- `quartz/styles/custom.scss` — 스타일
 
 ## 로컬 빌드
 
