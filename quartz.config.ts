@@ -12,7 +12,10 @@ const config: QuartzConfig = {
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
-    analytics: null,
+    analytics: {
+      provider: "goatcounter",
+      websiteId: "mingilab-kr",
+    },
     locale: "ko-KR",
     baseUrl: "mingilab-kr.github.io",
     ignorePatterns: ["private", "templates", ".obsidian"],
