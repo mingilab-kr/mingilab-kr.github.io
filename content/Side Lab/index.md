@@ -19,8 +19,8 @@ description: "스포츠 데이터 사이언스 · 영상 제작 연습 · 숏츠
   <div class="kb-hub-card kb-hub-card--amber">
     <span class="kb-hub-num">03 · SPORTS DATA SCIENCE</span>
     <div class="kb-hub-title"><a href="/Side-Lab/03-야구-시뮬레이션/">야구 시뮬레이션</a></div>
-    <p class="kb-hub-desc">실제 기록 기반 한 타석 확률 모델, KBO→MLB 삼진 보정 1.52배와 무보정 1.0배 관점, 타구 물리·좌표계.</p>
-    <span class="kb-hub-meta">2 Notes · Sports DS</span>
+    <p class="kb-hub-desc">Baseball Analytics · Sabermetrics — Plate-Appearance Markov Model, League Translation Factor, Matchup Optimization.</p>
+    <span class="kb-hub-meta">2 Notes · Baseball Analytics</span>
   </div>
   <div class="kb-hub-card kb-hub-card--amber">
     <span class="kb-hub-num">04 · SHORTS AUTOMATION</span>
@@ -34,7 +34,7 @@ description: "스포츠 데이터 사이언스 · 영상 제작 연습 · 숏츠
 
 | 채널 | YouTube | 주제 | 슬롯 |
 |---|---|---|---|
-| 한타석랩 | [채널 열기](https://www.youtube.com/channel/UCxYKJFQQd95_GB8Z7zhgftg) | KBO 타자 vs MLB 투수 1:1 한 타석 (Sports DS) | 07:00 |
+| 한타석랩 | [채널 열기](https://www.youtube.com/channel/UCxYKJFQQd95_GB8Z7zhgftg) | KBO 타자 vs MLB 투수 1:1 한 타석 (Baseball Analytics) | 07:00 |
 | 모르면손해보는돈 | [채널 열기](https://www.youtube.com/channel/UCG_iuoWD9r0iVNfKyz_z3wA) | 생활 법령·돈 (숏츠 자동화) | 13:00 |
 | 철학의힘 | [채널 열기](https://www.youtube.com/channel/UCDvIWg5srmW-GCUNGEQAlPw) | 사상가 한 줄 위로 (영상 제작 연습) | 19:00 |
 

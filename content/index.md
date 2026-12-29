@@ -82,8 +82,8 @@ description: "통계·신뢰성·데이터 분석 노트 — Reliability Enginee
       <span class="kb-track-badge">04 · 8 Notes</span>
     </div>
     <div class="kb-track-title"><a class="kb-track-link" href="/Side-Lab/">Side Lab</a></div>
-    <p class="kb-track-sub">Sports Data Science · 영상 제작 연습 · 숏츠 자동화</p>
-    <p class="kb-track-desc">야구 확률 모델, 영상 제작 연습, 숏츠 자동화 파이프라인.</p>
+    <p class="kb-track-sub">Baseball Analytics · 영상 제작 연습 · 숏츠 자동화</p>
+    <p class="kb-track-desc">Baseball Analytics·Sabermetrics 기반 Matchup Prediction, 영상 제작 연습, 숏츠 자동화 파이프라인.</p>
     <div class="kb-chips">
       <a href="/Side-Lab/01-숏폼-Trial--and--Error/">숏폼 Trial &amp; Error <em>1</em></a>
       <a href="/Side-Lab/02-채널별-실험-기록/">채널별 실험 기록 <em>3</em></a>
@@ -168,9 +168,9 @@ description: "통계·신뢰성·데이터 분석 노트 — Reliability Enginee
     <span class="kb-quick-arrow" aria-hidden="true">→</span>
   </a>
   <a class="kb-quick kb-quick--amber" href="/Side-Lab/03-야구-시뮬레이션/야구-한타석-확률모델-로직">
-    <span class="kb-quick-cat">Side Lab · Sports DS</span>
+    <span class="kb-quick-cat">Side Lab · Baseball Analytics</span>
     <span class="kb-quick-title">야구 한 타석 확률 모델</span>
-    <span class="kb-quick-desc">투수·타자 매칭 확률 구조와 시드 1회 추첨</span>
+    <span class="kb-quick-desc">Plate-Appearance Markov Model과 Matchup Optimization</span>
     <span class="kb-quick-arrow" aria-hidden="true">→</span>
   </a>
 </div>
