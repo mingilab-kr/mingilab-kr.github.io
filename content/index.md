@@ -181,10 +181,12 @@ description: "통계·신뢰성·데이터 분석 노트 — Reliability Enginee
   </div>
 </div>
 
-| 권 | 주제 | 노트 |
-|---|---|---|
-| 1권 | 확률·통계 기초 | [[Data & Statistics/01 확률·통계 기초/index|확률·통계 기초]] |
-| 2권 | 신뢰성 공학 Core | [[Reliability Engineering/01 Core 개념·기준/index|Core 개념·기준]] · [[Reliability Engineering/02 수명·정비주기/index|수명·정비주기]] |
-| 3권 | 데이터 품질·결측 · 정비기록 NLP | [[Data & Statistics/02 데이터 품질·결측/index|데이터 품질·결측]] · [[AI & Automation/01 정비기록 NLP·LLM/index|정비기록 NLP·LLM]] |
-| 4권 | 신뢰성 통계 ML · PdM · DL | [[AI & Automation/02 신뢰성 ML·PdM·DL/index|신뢰성 ML·PdM·DL]] |
-| 5권 | 인과추론·실험설계 · Data Product·MLOps | [[Data & Statistics/03 인과추론·실험설계/index|인과추론·실험설계]] · [[AI & Automation/03 Data Product·MLOps/index|Data Product·MLOps]] |
+| 권 | 주제 | 노트 | Materials PDF |
+|---|---|---|---|
+| 1권 | 확률·통계 기초 | [[Data & Statistics/01 확률·통계 기초/index|확률·통계 기초]] | [PDF 다운로드](/assets/materials/Vol1_Probability_Statistics_Foundations.pdf) |
+| 2권 | 신뢰성 공학 Core | [[Reliability Engineering/01 Core 개념·기준/index|Core 개념·기준]] · [[Reliability Engineering/02 수명·정비주기/index|수명·정비주기]] | [PDF 다운로드](/assets/materials/Vol2_Reliability_Engineering_Core.pdf) |
+| 3권 | 데이터 품질·결측 · 정비기록 NLP | [[Data & Statistics/02 데이터 품질·결측/index|데이터 품질·결측]] · [[AI & Automation/01 정비기록 NLP·LLM/index|정비기록 NLP·LLM]] | [PDF 다운로드](/assets/materials/Vol3_Data_Quality_Missingness_NLP.pdf) |
+| 4권 | 신뢰성 통계 ML · PdM · DL | [[AI & Automation/02 신뢰성 ML·PdM·DL/index|신뢰성 ML·PdM·DL]] | [PDF 다운로드](/assets/materials/Vol4_Reliability_ML_PdM_DeepLearning.pdf) |
+| 5권 | 인과추론·실험설계 · Data Product·MLOps | [[Data & Statistics/03 인과추론·실험설계/index|인과추론·실험설계]] · [[AI & Automation/03 Data Product·MLOps/index|Data Product·MLOps]] | [PDF 다운로드](/assets/materials/Vol5_Causal_Inference_DOE_DataProduct.pdf) |
+
+<p class="kb-mat-shortcut"><a href="/Materials/"><b>Materials</b></a> — 5권 정제 학습서 PDF를 한곳에서 내려받기 (권별 소개 · 구성 요약 · 페이지 수 · 파일 크기)</p>
