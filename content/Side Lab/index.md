@@ -13,8 +13,8 @@ description: "Baseball Analytics · 영상 제작 연습 · 숏츠 자동화 —
   <div class="kb-hub-card kb-hub-card--amber">
     <span class="kb-hub-num">02 · CHANNEL NOTES</span>
     <div class="kb-hub-title"><a href="/Side-Lab/02-채널별-실험-기록/">채널별 실험 기록</a></div>
-    <p class="kb-hub-desc">한타석랩(Baseball Analytics) · 철학의힘(영상 제작 연습) · 모르면손해보는돈(숏츠 자동화) 제작 로직.</p>
-    <span class="kb-hub-meta">3 Notes</span>
+    <p class="kb-hub-desc">한타석랩(Baseball Analytics) · 철학의힘(영상 제작 연습) 제작 로직.</p>
+    <span class="kb-hub-meta">2 Notes</span>
   </div>
   <div class="kb-hub-card kb-hub-card--amber">
     <span class="kb-hub-num">03 · SPORTS DATA SCIENCE</span>
@@ -35,7 +35,6 @@ description: "Baseball Analytics · 영상 제작 연습 · 숏츠 자동화 —
 | 채널 | YouTube | 주제 | 슬롯 |
 |---|---|---|---|
 | 한타석랩 | [채널 열기](https://www.youtube.com/channel/UCxYKJFQQd95_GB8Z7zhgftg) | KBO 타자 vs MLB 투수 1:1 한 타석 (Baseball Analytics) | 07:00 |
-| 모르면손해보는돈 | [채널 열기](https://www.youtube.com/channel/UCG_iuoWD9r0iVNfKyz_z3wA) | 생활 법령·돈 (숏츠 자동화) | 13:00 |
 | 철학의힘 | [채널 열기](https://www.youtube.com/channel/UCDvIWg5srmW-GCUNGEQAlPw) | 사상가 한 줄 위로 (영상 제작 연습) | 06:30 |
 
 ## 정리 기준

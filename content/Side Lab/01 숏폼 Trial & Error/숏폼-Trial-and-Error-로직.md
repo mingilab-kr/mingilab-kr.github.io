@@ -1,16 +1,17 @@
 ---
 title: "숏폼 Trial & Error · 영상 제작 연습"
-description: "숏츠 3채널 공통 운영 규칙, 지표 정의, 실험으로 확정한 변경 규칙."
+description: "숏츠 2채널 공통 운영 규칙, 지표 정의, 실험으로 확정한 변경 규칙."
 tags: [Shorts, VideoProduction, Experiment]
 ---
 
 | 채널 | 주제 | 포맷 | 슬롯 |
 |---|---|---|---|
 | [한타석랩](https://www.youtube.com/channel/UCxYKJFQQd95_GB8Z7zhgftg) | KBO 타자 vs MLB 투수 1:1 한 타석 | 35∼50초 · 1080×1920 · 30fps | 07:00 |
-| [모르면손해보는돈](https://www.youtube.com/channel/UCG_iuoWD9r0iVNfKyz_z3wA) | 생활 법령·최저임금·주휴수당·전월세 | 34∼35초 · 1080×1920 · 30fps | 13:00 |
 | [철학의힘](https://www.youtube.com/channel/UCDvIWg5srmW-GCUNGEQAlPw) | 사상가 원전 한 문장 | 27∼33초 · 1080×1920 · 30fps | 06:30 |
 
-채널별 제작 로직: [[한타석랩-로직|한타석랩]] · [[철학의힘-로직|철학의힘]] · [[모르면손해보는돈-로직|모르면손해보는돈]]
+채널별 제작 로직: [[한타석랩-로직|한타석랩]] · [[철학의힘-로직|철학의힘]]
+
+모르면손해보는돈 채널은 정리함. 지금은 철학의힘(06:30) · 한타석랩(07:00) 두 채널만 운영함.
 
 ## 운영 규칙
 

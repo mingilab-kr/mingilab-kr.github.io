@@ -17,7 +17,7 @@ description: "통계·신뢰성·데이터 분석 노트 — Reliability Enginee
     <div class="kb-badges">
       <span class="kb-badge"><b>4</b> Tracks</span>
       <span class="kb-badge"><b>12</b> Chapters</span>
-      <span class="kb-badge"><b>48</b> Notes</span>
+      <span class="kb-badge"><b>47</b> Notes</span>
     </div>
   </div>
 </div>
@@ -79,14 +79,14 @@ description: "통계·신뢰성·데이터 분석 노트 — Reliability Enginee
   <div class="kb-track kb-track--amber">
     <div class="kb-track-head">
       <span class="kb-track-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5.2 8.3A2 2 0 0 0 6.5 21h11a2 2 0 0 0 1.7-3.7L14 9V3"/><path d="M8.5 15h7"/></svg></span>
-      <span class="kb-track-badge">04 · 9 Notes</span>
+      <span class="kb-track-badge">04 · 8 Notes</span>
     </div>
     <div class="kb-track-title"><a class="kb-track-link" href="/Side-Lab/">Side Lab</a></div>
     <p class="kb-track-sub">Baseball Analytics · 영상 제작 연습 · 숏츠 자동화</p>
     <p class="kb-track-desc">Baseball Analytics·Sabermetrics 기반 Matchup Prediction, 영상 제작 연습, 숏츠 자동화 파이프라인.</p>
     <div class="kb-chips">
       <a href="/Side-Lab/01-숏폼-Trial--and--Error/">숏폼 Trial &amp; Error <em>1</em></a>
-      <a href="/Side-Lab/02-채널별-실험-기록/">채널별 실험 기록 <em>3</em></a>
+      <a href="/Side-Lab/02-채널별-실험-기록/">채널별 실험 기록 <em>2</em></a>
       <a href="/Side-Lab/03-야구-시뮬레이션/">야구 시뮬레이션 <em>3</em></a>
       <a href="/Side-Lab/04-콘텐츠-자동화/">콘텐츠 자동화 <em>2</em></a>
     </div>
