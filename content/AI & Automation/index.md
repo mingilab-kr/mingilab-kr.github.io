@@ -19,8 +19,8 @@ description: "정비기록 NLP·LLM, 신뢰성 ML·PdM·DL, Data Product·MLOps 
   <div class="kb-hub-card kb-hub-card--indigo">
     <span class="kb-hub-num">CHAPTER 03</span>
     <div class="kb-hub-title"><a href="/AI--and--Automation/03-Data-Product·MLOps/">Data Product·MLOps</a></div>
-    <p class="kb-hub-desc">원천→정제→분석 마트 3계층, Data Product·의사결정 도구, 드리프트·PSI, 재실행·모니터링·피드백 루프.</p>
-    <span class="kb-hub-meta">3 Notes · 5권 8∼10장</span>
+    <p class="kb-hub-desc">원천→정제→분석 마트 3계층, Data Product·의사결정 도구, 드리프트·PSI, AI-aware 데이터 설계(정제 파이프라인·인사이트 검증).</p>
+    <span class="kb-hub-meta">4 Notes · 5권 8∼10장</span>
   </div>
 </div>
 

@@ -11,6 +11,7 @@ description: "5권 8∼10장 — 데이터 아키텍처(원천→정제→마트
 | [[01-데이터-아키텍처-3계층|01 데이터 아키텍처 — 원천→정제→마트]] | 5권 8장 | Raw·Staging·Mart, dim/fact 테이블, 출처·제외 사유, Snowflake·dbt 요소 |
 | [[02-Data-Product-대시보드-의사결정도구|02 Data Product — 대시보드·의사결정 도구]] | 5권 9장 | 사용자별 질문, 좋은 대시보드 원칙 5, Prototype→Product, what-if, 자연어 질의 |
 | [[03-MLOps-드리프트-PSI-모니터링|03 MLOps — 드리프트·PSI·모니터링]] | 5권 10장 | 데이터·개념 drift, PSI, 운영 체크리스트 6, 성과를 말할 때 준비할 것 |
+| [[04-AI-aware-데이터-설계|04 AI-aware 데이터 설계 — LLM에 데이터만 붙이면 안 되는 이유]] | SlashLive 3화(외부) | raw 데이터를 LLM에 붙일 때의 세 가지 오답, 메뉴 분류·표준화 2단계 정제 파이프라인(Margin·Anchor·제약 클러스터링), Insight Discovery Framework, 5단계 Validation(Hold·Weak·Fail) |
 
 ## 한 판 요약
 

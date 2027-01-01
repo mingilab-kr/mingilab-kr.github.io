@@ -17,7 +17,7 @@ description: "통계·신뢰성·데이터 분석 노트 — Reliability Enginee
     <div class="kb-badges">
       <span class="kb-badge"><b>4</b> Tracks</span>
       <span class="kb-badge"><b>12</b> Chapters</span>
-      <span class="kb-badge"><b>47</b> Notes</span>
+      <span class="kb-badge"><b>48</b> Notes</span>
     </div>
   </div>
 </div>
@@ -64,7 +64,7 @@ description: "통계·신뢰성·데이터 분석 노트 — Reliability Enginee
   <div class="kb-track kb-track--indigo">
     <div class="kb-track-head">
       <span class="kb-track-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></span>
-      <span class="kb-track-badge">03 · 14 Notes</span>
+      <span class="kb-track-badge">03 · 15 Notes</span>
     </div>
     <div class="kb-track-title"><a class="kb-track-link" href="/AI--and--Automation/">AI &amp; Automation</a></div>
     <p class="kb-track-sub">정비기록 NLP에서 PdM·MLOps까지</p>
@@ -72,7 +72,7 @@ description: "통계·신뢰성·데이터 분석 노트 — Reliability Enginee
     <div class="kb-chips">
       <a href="/AI--and--Automation/01-정비기록-NLP·LLM/">정비기록 NLP·LLM <em>4</em></a>
       <a href="/AI--and--Automation/02-신뢰성-ML·PdM·DL/">신뢰성 ML·PdM·DL <em>7</em></a>
-      <a href="/AI--and--Automation/03-Data-Product·MLOps/">Data Product·MLOps <em>3</em></a>
+      <a href="/AI--and--Automation/03-Data-Product·MLOps/">Data Product·MLOps <em>4</em></a>
     </div>
   </div>
 
